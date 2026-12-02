@@ -25,6 +25,7 @@
 | :---: | :--- | :---: |
 | 🟢 **التفسير المقارن** | مناهج المفسرين، أسباب اختلافهم، وطرق الترجيح بين أقوالهم | [**ابدأ المذاكرة ←**](https://manassa-study.github.io/Tafseer/TafseerMaqaranAQU.html) |
 | 🔵 **تاريخ التفسير** | نشأة التفسير ومراحله وأشهر المفسرين ومصنفاتهم | [**ابدأ المذاكرة ←**](https://manassa-study.github.io/Tafseer/TareekhTafseerAQU.html) |
+| 🔴 **التلاوة والحفظ والتجويد ٣** | علاقات الحروف والإدغام، والوقف والابتداء، وهمزة الوصل، والرسم والضبط | [**ابدأ المذاكرة ←**](https://manassa-study.github.io/Tafseer/Tajweed3AQU.html) |
 
 ---
 
